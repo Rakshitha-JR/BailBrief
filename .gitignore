@@ -1,0 +1,16 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python and local test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Original data and generated artifacts
+/data/
+/artifacts/
